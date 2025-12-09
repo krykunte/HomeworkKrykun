@@ -1,0 +1,56 @@
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-color: rgb(223, 219, 219);
+    padding: 20px;
+    
+}
+
+header{
+  background-color: #0e06f4;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+nav {
+  margin: 15px 0;
+  background-color: #04e3f3;
+  padding: 10px;
+  border-radius: 8px;
+}
+nav a {
+  margin-right: 15px;
+  color: #333; 
+  text-decoration: none;
+}
+section {
+  background: rgb(11, 227, 242);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+section h2 {
+  color: #0435fb;
+}
+section p {
+  color: #310af3;
+  font-size: 18px;
+}
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4c6ef5;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #031459;
+}
+footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+}
+
